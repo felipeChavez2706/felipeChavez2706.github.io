@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Base de Datos | ElectroData</title>
+
+    <link rel="stylesheet" href="assets/styles.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="container nav">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">E</span>
+                <span>Electro<span class="highlight">Data</span></span>
+            </a>
+
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="index.html#categorias">Categorías</a>
+                <a href="base-datos.html">Base de datos</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- CONTENIDO -->
+    <main class="database-section">
+
+        <div class="container">
+
+            <a href="index.html" class="back-button">
+                ← Volver al inicio
+            </a>
+
+            <div class="section-heading">
+
+                <span class="eyebrow">ELECTRODATA</span>
+
+                <h2>Base de datos completa</h2>
+
+                <p>
+                    Consulta todos los equipos electrónicos,
+                    eléctricos e industriales registrados.
+                </p>
+
+            </div>
+
+            <!-- BUSCADOR -->
+            <div class="table-search">
+
+                <input
+                    type="search"
+                    id="tableSearch"
+                    placeholder="Buscar por código, nombre, marca, modelo o categoría..."
+                >
+
+            </div>
+
+            <p class="table-count" id="tableCount">
+                Cargando registros...
+            </p>
+
+            <!-- TABLA -->
+            <div class="table-container">
+
+                <table class="database-table">
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>CÓDIGO</th>
+                            <th>NOMBRE</th>
+                            <th>CATEGORÍA</th>
+                            <th>TIPO</th>
+                            <th>MARCA</th>
+                            <th>MODELO</th>
+                            <th>VOLTAJE</th>
+                            <th>CORRIENTE</th>
+                            <th>POTENCIA</th>
+                            <th>FRECUENCIA</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="databaseTableBody">
+
+                        <tr>
+                            <td colspan="11">
+                                Cargando base de datos...
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <a href="index.html" class="logo">
+                Electro<span class="highlight">Data</span>
+            </a>
+
+            <p>
+                © 2026 ElectroData. Plataforma de consulta técnica.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- CARGAR INFORMACIÓN -->
+    <script src="data/equipos.js"></script>
+    <script src="assets/database.js"></script>
+
+</body>
+</html>

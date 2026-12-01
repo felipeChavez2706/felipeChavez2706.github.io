@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ElectroData: base de datos de equipos electrónicos, eléctricos e industriales.">
+    <title>ElectroData | Base de datos técnica</title>
+
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="data/equipos.js"></script>
+    <script src="assets/app.js"></script>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="container nav">
+            <a href="#" class="logo">
+                <img src="assets/logo2.png" alt="Logo ElectroData" class="logo-img">
+            <span>Electro<span class="highlight">Data</span></span>
+            </a>
+
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#categorias">Categorías</a>
+                <a href="#base-datos">Base de datos</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- PORTADA -->
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+
+                <div class="hero-text">
+                    <span class="eyebrow">PLATAFORMA DE CONSULTA TÉCNICA</span>
+
+                    <h1>
+                        Toda la información
+                        <span class="highlight">en un solo lugar.</span>
+                    </h1>
+
+                    <p>
+                        Explora nuestra base de datos de equipos electrónicos,
+                        eléctricos e industriales. Encuentra características,
+                        especificaciones técnicas y datos de cada equipo.
+                    </p>
+
+                    <a href="#base-datos" class="main-button">
+                        ACCEDER A LA BASE DE DATOS
+                        <span>→</span>
+                        
+                    </a>
+                    <a href="base-datos.html" class="main-button">
+                         VER BASE DE DATOS ☷
+                          <span>→</span>
+                    </a>
+
+
+
+
+                    <div class="hero-info">
+                        <div>
+                            <strong>500+</strong>
+                            <small>Registros</small>
+                        </div>
+                        <div>
+                            <strong>3</strong>
+                            <small>Categorías principales</small>
+                        </div>
+                        <div>
+                            <strong>24/7</strong>
+                            <small>Consulta disponible</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="tech-circle">
+                        <div class="circle-inner">
+                            
+                            
+
+<a href="#" class="logo2">
+                <img src="assets/logo2.png" alt="Logo ElectroData" class="logo2-img">
+            
+            </a>
+
+
+                            <p><h4>INGENIERÍA ELECTRÓNICA</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CATEGORÍAS -->
+        <section class="categories" id="categorias">
+            <div class="container">
+                <div class="section-heading">
+                    <span class="eyebrow">EXPLORA</span>
+                    <h2>Categorías de equipos</h2>
+                    <p>Información organizada para facilitar tus consultas.</p>
+                </div>
+
+                <div class="category-grid">
+
+                    <article class="category-card">
+                        <div class="category-icon">⌁</div>
+                        <h3>Electrónica</h3>
+                        <p>
+                            Componentes, circuitos, sensores,
+                            módulos y dispositivos electrónicos.
+                        </p>
+                    </article>
+
+                    <article class="category-card">
+                        <div class="category-icon">ϟ</div>
+                        <h3>Eléctrica</h3>
+                        <p>
+                            Motores, transformadores, protecciones,
+                            conductores y equipos eléctricos.
+                        </p>
+                    </article>
+
+                    <article class="category-card">
+                        <div class="category-icon">⚙</div>
+                        <h3>Industrial</h3>
+                        <p>
+                            Automatización, control, instrumentación
+                            y maquinaria industrial.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- BASE DE DATOS -->
+        <section class="database-section" id="base-datos">
+            <div class="container">
+
+                <div class="section-heading">
+                    <span class="eyebrow">CATÁLOGO TÉCNICO</span>
+                    <h2>Base de datos de equipos</h2>
+                    <p>Busca y consulta información técnica de los equipos.</p>
+                </div>
+
+                <!-- BUSCADOR -->
+                <div class="search-panel">
+
+                    <div class="search-box">
+                        <input
+                            type="search"
+                            id="searchInput"
+                            placeholder="Buscar por nombre, marca, modelo o código..."
+                            aria-label="Buscar equipos"
+                        >
+                        <button id="searchButton" type="button">
+                            Buscar
+                        </button>
+                    </div>
+
+                    <div class="filters">
+                        <select id="categoryFilter">
+                            <option value="">Todas las categorías</option>
+                            <option value="Electrónica">Electrónica</option>
+                            <option value="Eléctrica">Eléctrica</option>
+                            <option value="Industrial">Industrial</option>
+                        </select>
+
+                        <select id="typeFilter">
+                            <option value="">Todos los tipos</option>
+                        </select>
+
+                        <button id="clearFilters" type="button">
+                            Limpiar filtros
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- RESULTADOS -->
+                <div class="results-header">
+                    <h3>Equipos disponibles</h3>
+                    <span id="resultsCount">Cargando registros...</span>
+                </div>
+
+                <div id="equipmentGrid" class="equipment-grid">
+                    <p class="loading">Cargando base de datos...</p>
+                </div>
+
+                <!-- PAGINACIÓN -->
+                <div id="pagination" class="pagination"></div>
+
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section class="contact-section" id="contacto">
+            <div class="container contact-content">
+                <div>
+                    <span class="eyebrow">Autor:</span>
+                    <h2>FELIPE CHAVEZ FLORES</h2>
+                    <p>
+                        Es una herramienta para consultar, organizar y
+                        encontrar información de equipos técnicos.
+                    </p>
+                </div>
+
+                <a href="#inicio" class="secondary-button">
+                    Volver al inicio ↑
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- MODAL DE INFORMACIÓN -->
+    <div id="equipmentModal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+
+            <button class="modal-close" id="closeModal"
+                    type="button" aria-label="Cerrar">
+                ×
+            </button>
+
+            <span class="eyebrow">FICHA TÉCNICA</span>
+
+            <h2 id="modalName">Nombre del equipo</h2>
+
+            <div id="modalDetails" class="modal-details"></div>
+
+        </div>
+    </div>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#inicio" class="logo">
+                Electro<span class="highlight">Data</span>
+            </a>
+
+            <p>
+                © 2026 ElectroData. Plataforma de consulta técnica.
+            </p>
+        </div>
+    </footer>
+
+    <script src="assets/app.js"></script>
+
+</body>
+</html>
